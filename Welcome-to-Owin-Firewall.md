@@ -4,6 +4,7 @@ OWIN defines a standard interface between .NET web servers and web applications.
 # Owin Firewall:
 Owin provides a very simple IP blocking mechanism for ASP.NET Core applications.
 
+```
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
 
 {
@@ -17,7 +18,7 @@ app.UseOwinFirewall(new Daenet.Owin.OwinFirewallOptions(new List<string>()
 
 app.UseMvc();
 }
-
+```
 # About the Application:
 These are the test applications for .net4 and .net5 with the help of Owin Webapp you can  able to use this firewall.
 To run this application just press start and and to unblock the particular Ip-addresses go into to the startup of the application 
