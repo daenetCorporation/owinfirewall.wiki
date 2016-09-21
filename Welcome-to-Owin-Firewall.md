@@ -25,7 +25,7 @@ With the ever growing use of mobile devices, social networks, cloud-based applic
  
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
 
-
+![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
 
 # Host OWIN in IIS
 In this section, we'll host OWIN in IIS. This option gives you the flexibility and composabity of an OWIN pipeline together with the mature feature set of IIS. Using this option, the OWIN application runs in the ASP.NET request pipeline.  
