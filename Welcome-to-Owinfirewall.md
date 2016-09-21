@@ -5,6 +5,7 @@ OWIN defines a standard interface between .NET web servers and web applications.
 Owin provides a very simple IP blocking mechanism for ASP.NET Core applications.
 
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
+
 {
 loggerFactory.AddConsole(Configuration.GetSection("Logging"));
 
