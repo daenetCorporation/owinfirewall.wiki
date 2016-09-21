@@ -20,8 +20,9 @@ app.UseMvc();
 }
 ```
 # About the Application:
-These are the test applications for .net4 and .net5 with the help of Owin Webapp you can  able to use this firewall.
-To run this application just press start and and to unblock the particular Ip-addresses go into to the startup of the application 
+These are the test applications for .net4 and .netCore with the help of Owin Webapp you can  able to use this firewall.
+How to run?
+To run this application just clone it, open the source code in Visual Studio and press start to run it. To unblock the particular Ip-addresses go into to the startup of the application and give that Ip-addresses.
 With the ever growing use of mobile devices, social networks, cloud-based applications e.g. Azure and intrusions, securing your business’ vital assets is critical. Daenet provides you the Owin firewall that keep running your applications safely.
  
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
