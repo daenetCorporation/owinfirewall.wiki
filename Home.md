@@ -3,12 +3,12 @@ OWIN firewall provides a simple OWIN middleware for IP address blocking of your 
 ```c#
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
 {
-loggerFactory.AddConsole(Configuration.GetSection("Logging"));
-loggerFactory.AddDebug();
-app.UseOwinFirewall(new Daenet.Owin.OwinFirewallOptions(new List<string>()
-{ "81.207.142.79", "::1", "localhost", "222.111.228.225/27" }));
-app.UseMvc();
-}
+   loggerFactory.AddConsole(Configuration.GetSection("Logging"));
+   loggerFactory.AddDebug();
+   app.UseOwinFirewall(new Daenet.Owin.OwinFirewallOptions(new List<string>()
+  { "81.207.142.79", "::1", "localhost", "222.111.228.225/27" }));
+     app.UseMvc();
+  }
 ```
 # About the Application:
 These are the test applications for .net4 and .netCore with the help of Owin Webapp you can  able to use this firewall.
