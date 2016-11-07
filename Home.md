@@ -1,9 +1,5 @@
-# What is OWIN?
-OWIN defines a standard interface between .NET web servers and web applications. The goal of the OWIN interface is to decouple server and application, encourage the development of simple modules for .NET web development, and, by being an open standard, stimulate the open source ecosystem of .NET web development tools.
-
-# Owin Firewall:
-Owin provides a very simple IP blocking mechanism for ASP.NET Core applications.
-
+# What is OWIN Firewall?
+OWIN firewall provides a simple OWIN middleware for IP address blocking on your web application or REST API. 
 ```c#
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
 {
