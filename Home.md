@@ -17,6 +17,7 @@ This example demonstrates how to enable a specific IP addresses and range of add
 
 #How to Block and Unblock Ip-Address
 When you are blocked not to access a certain website, to unblock it you have to go into the statrtup of the program and remove that Ip-address from the list. In the following picture you can see it
+https://github.com/daenetCorporation/owinfirewall/blob/master/OwinFirewallASP.NetCore/OwinIpList.JPG
 
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
 
