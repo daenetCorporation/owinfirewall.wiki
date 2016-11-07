@@ -1,9 +1,7 @@
 # What is OWIN Firewall?
 OWIN firewall provides a simple OWIN middleware for IP address blocking of your web application or REST API. 
-
-These repo contains two applications. One is implemented for .NET 4 and another one for .Net Core.
-## How to run?
-To specify addresses, which do not need to be blocked (whitelist) go into to the startup of the application and give that Ip-addresses as shown in the code below:
+These repo contains two applications. One is implemented for .NET 4 and another one for .Net Core. By default this OWIN middleware block all IP addresses.
+To specify addresses, which do not need to be blocked (whitelisted) go into to the startup of the application and give that Ip-addresses as shown in the code below:
 
 ```c#
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
@@ -15,7 +13,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
      app.UseMvc();
   }
 ```
-
+This example demonstrates how to enable a specific IP addresses and range of addresses by using of CIDR specification.
 
 # Debug
 When you are blocked not to access a certain website, to unblock it you have to go into the statrtup and remove that Ip-address from the list.
