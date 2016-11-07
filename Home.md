@@ -1,5 +1,5 @@
 # What is OWIN Firewall?
-OWIN firewall provides a simple OWIN middleware for IP address blocking on your web application or REST API. 
+OWIN firewall provides a simple OWIN middleware for IP address blocking of your web application or REST API. 
 ```c#
 public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
 {
