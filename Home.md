@@ -20,7 +20,7 @@ When you are blocked not to access a certain website, to unblock it you have to 
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/OwinFirewallASP.NetCore/OwinIpList.JPG)
 
 This page is showing that your access has been denied
-![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
+![This page is showing that your access has been denied]((https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg))
 
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
 
