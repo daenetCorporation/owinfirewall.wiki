@@ -25,5 +25,5 @@ This page is showing that your access has been denied
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
 
 #How to add Nuget Package to the application
-After cloning the project add the nuget package to the solution. To make it applicable, do the following: open the prompt window, build the solution and create nuget package by typing the command "dotnet pack" it will create the .nupkg files. 
+After cloning the project add the nuget package to the solution. To make it applicable, do the following: open the prompt window, build the solution and create nuget package by typing the command "dotnet pack" it will create the .nupkg files in the debug folder of OwinFirewall. 
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/AddNugetPackageToApplication0.png)
