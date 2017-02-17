@@ -19,7 +19,7 @@ This example demonstrates how to enable a specific IP addresses and range of add
 To unblock an Ip-address should go into the startup of the program and type that particular Ip-address in the list to have an access on it. In the following picture you can see it
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/OwinFirewallASP.NetCore/OwinIpList.JPG)
 
-This page is showing that your access has been denied
+# In case when access is being denied
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
 
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
