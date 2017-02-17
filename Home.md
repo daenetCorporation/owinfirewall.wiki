@@ -19,10 +19,10 @@ This example demonstrates how to enable a specific IP addresses and range of add
 To unblock an Ip-address should go into the startup of the program and type that particular Ip-address in the list to have an access on it. In the following picture you can see it
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/OwinFirewallASP.NetCore/OwinIpList.JPG)
 
-# In case when access is being denied
-![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
-
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
+# In case when access is being denied
+This webpage appears when your access will denied
+![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
 
 #How to add Nuget Package to the application
 After cloning the project add the nuget package to the solution. To make it applicable, do the following: open the prompt window, build the solution and create nuget package by typing the command ```dotnet pack``` it will create the .nupkg files in the debug folder of OwinFirewall. 
