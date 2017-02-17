@@ -15,15 +15,15 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 ```
 This example demonstrates how to enable a specific IP addresses and range of addresses by using of CIDR specification.
 
-#How to Block and Unblock Ip-Address
-To unblock an Ip-address should go into the startup of the program and type that particular Ip-address in the list to have an access on it. In the following picture you can see it
+#How to Block and Unblock IP Address
+To unblock an Ip-address should go into the startup of the program and type that particular IP address in the list to have an access on it. In the following picture you can see it
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/OwinFirewallASP.NetCore/OwinIpList.JPG)
 
-# If the local Ip-Address is unblocked 
+# If the local IP Address is unblocked 
 if the local ip address is unblocked in the ip blocking list, then it will display the following page
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owin.png)
 # In case when access is being denied
-This web page will appear when the ip-address is blocked for a perticular application.
+This web page will appear when the IP address is blocked for a perticular application.
 ![](https://github.com/daenetCorporation/owinfirewall/blob/master/Images/owinFirewall.jpg)
 
 #How to add Nuget Package to the application
